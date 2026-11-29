@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T08:10:05",
+    "generated_at": "2026-11-29T12:10:04",
     "machine": "Air",
     "status": "stale",
     "title": "能源价格看板",
@@ -22044,8 +22044,8 @@
       "ok": true,
       "latest_count": 12,
       "fetch_date": "2026-11-29",
-      "run_at": "2026-11-29 08:00:04",
-      "checked_at": "2026-11-29 08:00:11",
+      "run_at": "2026-11-29 09:08:08",
+      "checked_at": "2026-11-29 09:08:15",
       "alerts": [],
       "warnings": [
         "指标近期在、今日缺失：广州港(Q5500)[Mysteel]（疑上游改版/降级）",
@@ -22058,17 +22058,17 @@
     "source_files": {
       "today": {
         "path": "/Users/hydtzyj/coal-watch/data/today.json",
-        "mtime": "2026-11-29T08:00:07",
+        "mtime": "2026-11-29T09:08:10",
         "bytes": 4571
       },
       "validation": {
         "path": "/Users/hydtzyj/coal-watch/data/validation.json",
-        "mtime": "2026-11-29T08:00:11",
+        "mtime": "2026-11-29T09:08:15",
         "bytes": 633
       },
       "history": {
         "path": "/Users/hydtzyj/coal-watch/data/history.csv",
-        "mtime": "2026-11-29T08:00:08",
+        "mtime": "2026-11-29T09:08:10",
         "bytes": 523006
       }
     }
