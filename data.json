@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T08:16:31",
+    "generated_at": "2026-11-30T08:55:48",
     "machine": "Air",
     "status": "ok",
     "title": "能源价格看板",
@@ -22094,10 +22094,9 @@
       "latest_count": 13,
       "fetch_date": "2026-11-30",
       "run_at": "2026-11-30 08:00:04",
-      "checked_at": "2026-11-30 05:09:19",
+      "checked_at": "2026-11-30 08:55:48",
       "alerts": [],
       "warnings": [
-        "指标近期在、今日缺失：广州港(Q5500)[Mysteel]（疑上游改版/降级）",
         "跨口径价差：5500K坑口价 841[鄂尔多斯OSPI 2026-11-27] vs 秦皇岛港5500K 755[环渤海BSPI 2026-11-25]，差 +86 元/吨 —— 不同地区/口径/频度，非同一价格链，请人工判断，勿当解析错误",
         "长江口5500K 源站停更/滞后于 2025-11-28（距今 367 天），不可按当日行情解读",
         "北方港5500K 源站停更/滞后于 2025-11-28（距今 367 天），不可按当日行情解读"
@@ -22112,8 +22111,8 @@
       },
       "validation": {
         "path": "/Users/hydtzyj/coal-watch/data/validation.json",
-        "mtime": "2026-11-30T05:09:19",
-        "bytes": 633
+        "mtime": "2026-11-30T08:55:48",
+        "bytes": 539
       },
       "history": {
         "path": "/Users/hydtzyj/coal-watch/data/history.csv",
