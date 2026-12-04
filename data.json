@@ -1,240 +1,15 @@
 {
   "meta": {
-    "generated_at": "2026-12-03T12:13:46",
+    "generated_at": "2026-12-04T08:22:12",
     "machine": "Air",
-    "status": "ok",
+    "status": "partial",
     "title": "能源价格看板",
     "version": "1.2.1"
   },
   "coal": {
     "name": "coal",
-    "summary": {
-      "thermal_q5500": {
-        "indicator": "动力煤5500综合价",
-        "value": 609.0,
-        "value_text": "609",
-        "change": -1.0,
-        "change_pct": -0.16,
-        "unit": "元/吨",
-        "date": "2026-12-02",
-        "source": "CCTD",
-        "status": "ok",
-        "note": "",
-        "age_days": 1,
-        "direction": "down"
-      },
-      "qhd_5500": {
-        "indicator": "秦皇岛港5500K",
-        "value": 755.0,
-        "value_text": "750-760",
-        "change": 10.0,
-        "change_pct": 1.34,
-        "unit": "元/吨",
-        "date": "2026-12-02",
-        "source": "CCTD",
-        "status": "ok",
-        "note": "",
-        "age_days": 1,
-        "direction": "up"
-      },
-      "pit_5500": {
-        "indicator": "5500K坑口价",
-        "value": 841.0,
-        "value_text": "838-844",
-        "change": 10.0,
-        "change_pct": 1.2,
-        "unit": "元/吨",
-        "date": "2026-12-02",
-        "source": "CCTD",
-        "status": "ok",
-        "note": "",
-        "age_days": 1,
-        "direction": "up"
-      },
-      "qhd_inventory": {
-        "indicator": "秦皇岛港库存",
-        "value": 607.0,
-        "value_text": "607",
-        "change": -1.0,
-        "change_pct": null,
-        "unit": "万吨",
-        "date": "2026-12-01",
-        "source": "CCTD",
-        "status": "ok",
-        "note": "",
-        "age_days": 2,
-        "direction": "down"
-      }
-    },
+    "summary": {},
     "latest": [
-      {
-        "indicator": "动力煤5500综合价",
-        "value": 609.0,
-        "value_text": "609",
-        "change": -1.0,
-        "change_pct": -0.16,
-        "unit": "元/吨",
-        "date": "2026-12-02",
-        "source": "CCTD",
-        "status": "ok",
-        "note": "",
-        "age_days": 1,
-        "direction": "down"
-      },
-      {
-        "indicator": "秦皇岛港5500K",
-        "value": 755.0,
-        "value_text": "750-760",
-        "change": 10.0,
-        "change_pct": 1.34,
-        "unit": "元/吨",
-        "date": "2026-12-02",
-        "source": "CCTD",
-        "status": "ok",
-        "note": "",
-        "age_days": 1,
-        "direction": "up"
-      },
-      {
-        "indicator": "综合指数",
-        "value": 754.0,
-        "value_text": "754",
-        "change": -1.0,
-        "change_pct": -0.13,
-        "unit": "元/吨",
-        "date": "2026-12-02",
-        "source": "CCTD",
-        "status": "ok",
-        "note": "",
-        "age_days": 1,
-        "direction": "down"
-      },
-      {
-        "indicator": "5500K坑口价",
-        "value": 841.0,
-        "value_text": "838-844",
-        "change": 10.0,
-        "change_pct": 1.2,
-        "unit": "元/吨",
-        "date": "2026-12-02",
-        "source": "CCTD",
-        "status": "ok",
-        "note": "",
-        "age_days": 1,
-        "direction": "up"
-      },
-      {
-        "indicator": "北方港5500K",
-        "value": 827.0,
-        "value_text": "827",
-        "change": -3.0,
-        "change_pct": -0.36,
-        "unit": "元/吨",
-        "date": "2026-12-02",
-        "source": "CCTD",
-        "status": "ok",
-        "note": "",
-        "age_days": 1,
-        "direction": "down"
-      },
-      {
-        "indicator": "长江口5500K",
-        "value": 856.0,
-        "value_text": "856",
-        "change": -5.0,
-        "change_pct": -0.58,
-        "unit": "元/吨",
-        "date": "2026-12-02",
-        "source": "CCTD",
-        "status": "ok",
-        "note": "",
-        "age_days": 1,
-        "direction": "down"
-      },
-      {
-        "indicator": "广州港(Q5500)",
-        "value": 1065.0,
-        "value_text": "1065",
-        "change": 0.0,
-        "change_pct": null,
-        "unit": "元/吨",
-        "date": "2026-11-30",
-        "source": "Mysteel",
-        "status": "ok",
-        "note": "",
-        "age_days": 3,
-        "direction": "flat"
-      },
-      {
-        "indicator": "秦皇岛港库存",
-        "value": 607.0,
-        "value_text": "607",
-        "change": -1.0,
-        "change_pct": null,
-        "unit": "万吨",
-        "date": "2026-12-01",
-        "source": "CCTD",
-        "status": "ok",
-        "note": "",
-        "age_days": 2,
-        "direction": "down"
-      },
-      {
-        "indicator": "5500K车板价",
-        "value": 891.0,
-        "value_text": "888-894",
-        "change": 11.0,
-        "change_pct": 1.25,
-        "unit": "元/吨",
-        "date": "2026-12-02",
-        "source": "CCTD",
-        "status": "ok",
-        "note": "",
-        "age_days": 1,
-        "direction": "up"
-      },
-      {
-        "indicator": "环渤海港口库存",
-        "value": 2540.4,
-        "value_text": "2540.4",
-        "change": -8.7,
-        "change_pct": null,
-        "unit": "万吨",
-        "date": "2026-12-01",
-        "source": "CCTD",
-        "status": "ok",
-        "note": "",
-        "age_days": 2,
-        "direction": "down"
-      },
-      {
-        "indicator": "内蒙古沫煤(Q5500坑口)",
-        "value": 1016.0,
-        "value_text": "1016",
-        "change": null,
-        "change_pct": null,
-        "unit": "元/吨",
-        "date": "2026-12-01",
-        "source": "Mysteel",
-        "status": "ok",
-        "note": "",
-        "age_days": 2,
-        "direction": "flat"
-      },
-      {
-        "indicator": "山西沫煤(Q5500坑口)",
-        "value": 1016.0,
-        "value_text": "1016",
-        "change": null,
-        "change_pct": null,
-        "unit": "元/吨",
-        "date": "2026-12-01",
-        "source": "Mysteel",
-        "status": "ok",
-        "note": "",
-        "age_days": 2,
-        "direction": "flat"
-      },
       {
         "indicator": "度电毛利",
         "value": 143.0,
@@ -246,7 +21,7 @@
         "source": "测算",
         "status": "ok",
         "note": "",
-        "age_days": 3,
+        "age_days": 4,
         "direction": "flat"
       }
     ],
@@ -22140,7 +21915,7 @@
           "source": "CCTD",
           "status": "ok",
           "note": "",
-          "age_days": 2,
+          "age_days": 3,
           "direction": "flat"
         },
         {
@@ -22155,7 +21930,7 @@
           "source": "CCTD",
           "status": "ok",
           "note": "",
-          "age_days": 2,
+          "age_days": 3,
           "direction": "down"
         },
         {
@@ -22170,7 +21945,7 @@
           "source": "CCTD",
           "status": "ok",
           "note": "",
-          "age_days": 6,
+          "age_days": 7,
           "direction": "down"
         },
         {
@@ -22185,7 +21960,7 @@
           "source": "CCTD",
           "status": "ok",
           "note": "",
-          "age_days": 8,
+          "age_days": 9,
           "direction": "down"
         }
       ],
@@ -22195,9 +21970,9 @@
     "status": {
       "state": "ok",
       "ok": true,
-      "latest_count": 13,
-      "fetch_date": "2026-12-02",
-      "run_at": "2026-12-02 08:01:24",
+      "latest_count": 1,
+      "fetch_date": "2026-12-04",
+      "run_at": "2026-12-04 08:01:58",
       "checked_at": "2026-12-02 08:03:10",
       "alerts": [],
       "warnings": [
@@ -22210,8 +21985,8 @@
     "source_files": {
       "today": {
         "path": "/Users/hydtzyj/coal-watch/data/today.json",
-        "mtime": "2026-12-02T08:01:41",
-        "bytes": 4801
+        "mtime": "2026-12-04T08:04:22",
+        "bytes": 540
       },
       "validation": {
         "path": "/Users/hydtzyj/coal-watch/data/validation.json",
@@ -22220,7 +21995,7 @@
       },
       "history": {
         "path": "/Users/hydtzyj/coal-watch/data/history.csv",
-        "mtime": "2026-12-02T08:01:41",
+        "mtime": "2026-12-04T08:04:22",
         "bytes": 525850
       }
     }
@@ -22230,31 +22005,31 @@
     "summary": {
       "guangdong_lng": {
         "indicator": "广东LNG出站价",
-        "value": 7502.0,
-        "value_text": "7502",
-        "change": 0.0,
-        "change_pct": 0.0,
+        "value": null,
+        "value_text": "未取到",
+        "change": null,
+        "change_pct": null,
         "unit": "元/吨",
-        "date": "2026-12-01",
+        "date": "2026-12-04",
         "source": "上海交易中心",
-        "status": "ok",
-        "note": "",
-        "age_days": 2,
+        "status": "miss",
+        "note": "shpgx 接口失败",
+        "age_days": 0,
         "direction": "flat"
       },
       "national_lng": {
         "indicator": "全国LNG出站价",
-        "value": 7094.0,
-        "value_text": "7094",
-        "change": -10.0,
-        "change_pct": -0.14,
+        "value": null,
+        "value_text": "未取到",
+        "change": null,
+        "change_pct": null,
         "unit": "元/吨",
-        "date": "2026-12-01",
+        "date": "2026-12-04",
         "source": "上海交易中心",
-        "status": "ok",
-        "note": "",
-        "age_days": 2,
-        "direction": "down"
+        "status": "miss",
+        "note": "shpgx 接口失败",
+        "age_days": 0,
+        "direction": "flat"
       },
       "jkm": {
         "indicator": "JKM",
@@ -22263,11 +22038,11 @@
         "change": null,
         "change_pct": null,
         "unit": "美元/MMBtu",
-        "date": "2026-12-02",
+        "date": "2026-12-04",
         "source": "EnergyRiskIQ",
         "status": "miss",
         "note": "EnergyRiskIQ 接口失败",
-        "age_days": 1,
+        "age_days": 0,
         "direction": "flat"
       },
       "henry_hub": {
@@ -22277,11 +22052,11 @@
         "change": null,
         "change_pct": null,
         "unit": "美元/MMBtu",
-        "date": "2026-12-02",
+        "date": "2026-12-04",
         "source": "EIA",
         "status": "miss",
         "note": "EIA 接口失败/无数据",
-        "age_days": 1,
+        "age_days": 0,
         "direction": "flat"
       },
       "ttf": {
@@ -22291,69 +22066,69 @@
         "change": null,
         "change_pct": null,
         "unit": "美元/MMBtu",
-        "date": "2026-12-02",
+        "date": "2026-12-04",
         "source": "手动",
         "status": "manual",
         "note": "JOGMEC 未解析到该指标",
-        "age_days": 1,
+        "age_days": 0,
         "direction": "flat"
       }
     },
     "latest": [
       {
         "indicator": "广东LNG出站价",
-        "value": 7502.0,
-        "value_text": "7502",
-        "change": 0.0,
-        "change_pct": 0.0,
+        "value": null,
+        "value_text": "未取到",
+        "change": null,
+        "change_pct": null,
         "unit": "元/吨",
-        "date": "2026-12-01",
+        "date": "2026-12-04",
         "source": "上海交易中心",
-        "status": "ok",
-        "note": "",
-        "age_days": 2,
+        "status": "miss",
+        "note": "shpgx 接口失败",
+        "age_days": 0,
         "direction": "flat"
       },
       {
         "indicator": "全国LNG出站价",
-        "value": 7094.0,
-        "value_text": "7094",
-        "change": -10.0,
-        "change_pct": -0.14,
+        "value": null,
+        "value_text": "未取到",
+        "change": null,
+        "change_pct": null,
         "unit": "元/吨",
-        "date": "2026-12-01",
+        "date": "2026-12-04",
         "source": "上海交易中心",
-        "status": "ok",
-        "note": "",
-        "age_days": 2,
-        "direction": "down"
+        "status": "miss",
+        "note": "shpgx 接口失败",
+        "age_days": 0,
+        "direction": "flat"
       },
       {
         "indicator": "浙江LNG出站价",
-        "value": 7810.0,
-        "value_text": "7810",
-        "change": -67.0,
-        "change_pct": -0.85,
+        "value": null,
+        "value_text": "未取到",
+        "change": null,
+        "change_pct": null,
         "unit": "元/吨",
-        "date": "2026-12-01",
+        "date": "2026-12-04",
         "source": "上海交易中心",
-        "status": "ok",
-        "note": "",
-        "age_days": 2,
-        "direction": "down"
+        "status": "miss",
+        "note": "shpgx 接口失败",
+        "age_days": 0,
+        "direction": "flat"
       },
       {
         "indicator": "江苏LNG出站价",
-        "value": 7417.0,
-        "value_text": "7417",
-        "change": 0.0,
-        "change_pct": 0.0,
+        "value": null,
+        "value_text": "未取到",
+        "change": null,
+        "change_pct": null,
         "unit": "元/吨",
-        "date": "2026-12-01",
+        "date": "2026-12-04",
         "source": "上海交易中心",
-        "status": "ok",
-        "note": "",
-        "age_days": 2,
+        "status": "miss",
+        "note": "shpgx 接口失败",
+        "age_days": 0,
         "direction": "flat"
       },
       {
@@ -22363,11 +22138,11 @@
         "change": null,
         "change_pct": null,
         "unit": "美元/MMBtu",
-        "date": "2026-12-02",
+        "date": "2026-12-04",
         "source": "EnergyRiskIQ",
         "status": "miss",
         "note": "EnergyRiskIQ 接口失败",
-        "age_days": 1,
+        "age_days": 0,
         "direction": "flat"
       },
       {
@@ -22377,11 +22152,11 @@
         "change": null,
         "change_pct": null,
         "unit": "美元/MMBtu",
-        "date": "2026-12-02",
+        "date": "2026-12-04",
         "source": "EIA",
         "status": "miss",
         "note": "EIA 接口失败/无数据",
-        "age_days": 1,
+        "age_days": 0,
         "direction": "flat"
       },
       {
@@ -22391,11 +22166,11 @@
         "change": null,
         "change_pct": null,
         "unit": "美元/MMBtu",
-        "date": "2026-12-02",
+        "date": "2026-12-04",
         "source": "手动",
         "status": "manual",
         "note": "JOGMEC 未解析到该指标",
-        "age_days": 1,
+        "age_days": 0,
         "direction": "flat"
       },
       {
@@ -22405,11 +22180,11 @@
         "change": null,
         "change_pct": null,
         "unit": "元/吨",
-        "date": "2026-12-02",
+        "date": "2026-12-04",
         "source": "上海交易中心",
         "status": "miss",
-        "note": "近10天该地区无有效报价",
-        "age_days": 1,
+        "note": "shpgx 接口失败",
+        "age_days": 0,
         "direction": "flat"
       }
     ],
@@ -48455,7 +48230,7 @@
           "source": "上海交易中心",
           "status": "ok",
           "note": "",
-          "age_days": 2,
+          "age_days": 3,
           "direction": "down"
         },
         {
@@ -48470,7 +48245,7 @@
           "source": "上海交易中心",
           "status": "ok",
           "note": "",
-          "age_days": 2,
+          "age_days": 3,
           "direction": "flat"
         },
         {
@@ -48485,7 +48260,7 @@
           "source": "上海交易中心",
           "status": "ok",
           "note": "",
-          "age_days": 2,
+          "age_days": 3,
           "direction": "down"
         },
         {
@@ -48500,7 +48275,7 @@
           "source": "上海交易中心",
           "status": "ok",
           "note": "",
-          "age_days": 2,
+          "age_days": 3,
           "direction": "flat"
         },
         {
@@ -48515,7 +48290,7 @@
           "source": "上海交易中心",
           "status": "ok",
           "note": "",
-          "age_days": 54,
+          "age_days": 55,
           "direction": "flat"
         },
         {
@@ -48530,7 +48305,7 @@
           "source": "JOGMEC/Platts(周)",
           "status": "ok",
           "note": "",
-          "age_days": 6,
+          "age_days": 7,
           "direction": "down"
         },
         {
@@ -48545,7 +48320,7 @@
           "source": "EIA",
           "status": "ok",
           "note": "",
-          "age_days": 9,
+          "age_days": 10,
           "direction": "up"
         },
         {
@@ -48560,34 +48335,24 @@
           "source": "JOGMEC/Platts(周)",
           "status": "ok",
           "note": "",
-          "age_days": 6,
+          "age_days": 7,
           "direction": "down"
         }
       ],
       "title": "天然气历史 · 国内LNG × 国际基准"
     },
-    "conversions": {
-      "lng_ton_to_m3": {
-        "indicator": "广东LNG换算",
-        "input_label": "广东 LNG",
-        "input_value": 7502.0,
-        "input_unit": "元/吨",
-        "factor": 1380.0,
-        "value": 5.436231884057971,
-        "unit": "元/立方米",
-        "date": "2026-12-01",
-        "source": "上海交易中心",
-        "note": "元/吨 ÷ 1380"
-      }
-    },
+    "conversions": {},
     "status": {
-      "state": "ok",
-      "ok": true,
+      "state": "partial",
+      "ok": false,
       "latest_count": 8,
-      "fetch_date": "2026-12-02",
-      "run_at": "2026-12-02 08:01:23",
-      "checked_at": "2026-12-02 08:12:23",
-      "alerts": [],
+      "fetch_date": "2026-12-04",
+      "run_at": "2026-12-04 08:01:58",
+      "checked_at": "2026-12-04 08:04:03",
+      "alerts": [
+        "所有数据源都没拿到有效数值（网络/接口改版？）",
+        "国内主源缺失：上海交易中心 全国LNG出站价 未取到"
+      ],
       "warnings": [
         "Henry Hub（EIA）本次未取到：EIA 接口失败/无数据",
         "JKM（EnergyRiskIQ）本次未取到：EnergyRiskIQ 接口失败"
@@ -48597,13 +48362,13 @@
     "source_files": {
       "today": {
         "path": "/Users/hydtzyj/gas-watch/data/today.json",
-        "mtime": "2026-12-02T08:12:22",
-        "bytes": 2426
+        "mtime": "2026-12-04T08:04:03",
+        "bytes": 2504
       },
       "validation": {
         "path": "/Users/hydtzyj/gas-watch/data/validation.json",
-        "mtime": "2026-12-02T08:12:23",
-        "bytes": 233
+        "mtime": "2026-12-04T08:04:03",
+        "bytes": 387
       },
       "history": {
         "path": "/Users/hydtzyj/gas-watch/data/history.csv",
