@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T08:22:12",
+    "generated_at": "2026-12-04T12:14:57",
     "machine": "Air",
     "status": "partial",
     "title": "能源价格看板",
@@ -21968,17 +21968,17 @@
     },
     "conversions": {},
     "status": {
-      "state": "ok",
-      "ok": true,
+      "state": "partial",
+      "ok": false,
       "latest_count": 1,
       "fetch_date": "2026-12-04",
       "run_at": "2026-12-04 08:01:58",
-      "checked_at": "2026-12-02 08:03:10",
-      "alerts": [],
+      "checked_at": "2026-12-04 08:55:09",
+      "alerts": [
+        "主源指标缺失：CCTD 秦皇岛港5500K 未抓到"
+      ],
       "warnings": [
-        "跨口径价差：5500K坑口价 841[鄂尔多斯OSPI 2026-11-27] vs 秦皇岛港5500K 755[环渤海BSPI 2026-11-25]，差 +86 元/吨 —— 不同地区/口径/频度，非同一价格链，请人工判断，勿当解析错误",
-        "长江口5500K 源站停更/滞后于 2025-11-28（距今 369 天），不可按当日行情解读",
-        "北方港5500K 源站停更/滞后于 2025-11-28（距今 369 天），不可按当日行情解读"
+        "指标近期在、今日缺失：5500K坑口价[CCTD]、5500K车板价[CCTD]、内蒙古沫煤(Q5500坑口)[Mysteel]、动力煤5500综合价[CCTD]、北方港5500K[CCTD]、山西沫煤(Q5500坑口)[Mysteel]、广州港(Q5500)[Mysteel]、环渤海港口库存[CCTD]、秦皇岛港5500K[CCTD]、秦皇岛港库存[CCTD]、综合指数[CCTD]、长江口5500K[CCTD]（疑上游改版/降级）"
       ],
       "stale_indicators": []
     },
@@ -21990,8 +21990,8 @@
       },
       "validation": {
         "path": "/Users/hydtzyj/coal-watch/data/validation.json",
-        "mtime": "2026-12-02T08:03:10",
-        "bytes": 539
+        "mtime": "2026-12-04T08:55:09",
+        "bytes": 553
       },
       "history": {
         "path": "/Users/hydtzyj/coal-watch/data/history.csv",
@@ -48347,8 +48347,8 @@
       "ok": false,
       "latest_count": 8,
       "fetch_date": "2026-12-04",
-      "run_at": "2026-12-04 08:01:58",
-      "checked_at": "2026-12-04 08:04:03",
+      "run_at": "2026-12-04 08:22:12",
+      "checked_at": "2026-12-04 09:45:20",
       "alerts": [
         "所有数据源都没拿到有效数值（网络/接口改版？）",
         "国内主源缺失：上海交易中心 全国LNG出站价 未取到"
@@ -48362,12 +48362,12 @@
     "source_files": {
       "today": {
         "path": "/Users/hydtzyj/gas-watch/data/today.json",
-        "mtime": "2026-12-04T08:04:03",
+        "mtime": "2026-12-04T09:45:20",
         "bytes": 2504
       },
       "validation": {
         "path": "/Users/hydtzyj/gas-watch/data/validation.json",
-        "mtime": "2026-12-04T08:04:03",
+        "mtime": "2026-12-04T09:45:20",
         "bytes": 387
       },
       "history": {
