@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-14T08:10:05",
+    "generated_at": "2026-12-14T12:10:03",
     "machine": "Air",
     "status": "ok",
     "title": "能源价格看板",
@@ -53,17 +53,17 @@
       },
       "qhd_inventory": {
         "indicator": "秦皇岛港库存",
-        "value": 605.0,
-        "value_text": "605",
-        "change": -15.0,
+        "value": 566.0,
+        "value_text": "566",
+        "change": 0.0,
         "change_pct": null,
         "unit": "万吨",
-        "date": "2026-12-11",
+        "date": "2026-12-14",
         "source": "CCTD",
         "status": "ok",
         "note": "",
-        "age_days": 3,
-        "direction": "down"
+        "age_days": 0,
+        "direction": "flat"
       }
     },
     "latest": [
@@ -153,17 +153,17 @@
       },
       {
         "indicator": "秦皇岛港库存",
-        "value": 605.0,
-        "value_text": "605",
-        "change": -15.0,
+        "value": 566.0,
+        "value_text": "566",
+        "change": 0.0,
         "change_pct": null,
         "unit": "万吨",
-        "date": "2026-12-11",
+        "date": "2026-12-14",
         "source": "CCTD",
         "status": "ok",
         "note": "",
-        "age_days": 3,
-        "direction": "down"
+        "age_days": 0,
+        "direction": "flat"
       },
       {
         "indicator": "5500K车板价",
@@ -200,11 +200,11 @@
         "change": null,
         "change_pct": null,
         "unit": "元/吨",
-        "date": "2026-12-13",
+        "date": "2026-12-14",
         "source": "Mysteel",
         "status": "ok",
         "note": "",
-        "age_days": 1,
+        "age_days": 0,
         "direction": "flat"
       },
       {
@@ -214,11 +214,11 @@
         "change": null,
         "change_pct": null,
         "unit": "元/吨",
-        "date": "2026-12-13",
+        "date": "2026-12-14",
         "source": "Mysteel",
         "status": "ok",
         "note": "",
-        "age_days": 1,
+        "age_days": 0,
         "direction": "flat"
       },
       {
@@ -6350,6 +6350,21 @@
             "date": "2026-12-11",
             "value": 605.0,
             "change": -15.0
+          },
+          {
+            "date": "2026-12-12",
+            "value": 585.0,
+            "change": -20.0
+          },
+          {
+            "date": "2026-12-13",
+            "value": 566.0,
+            "change": -19.0
+          },
+          {
+            "date": "2026-12-14",
+            "value": 566.0,
+            "change": 0.0
           }
         ]
       }
@@ -13618,9 +13633,9 @@
           "unit": "万吨",
           "axis": "inventory",
           "selected": true,
-          "point_count": 198,
+          "point_count": 201,
           "date_start": "2026-05-28",
-          "date_end": "2026-12-11",
+          "date_end": "2026-12-14",
           "points": [
             {
               "date": "2026-05-28",
@@ -14413,6 +14428,18 @@
             {
               "date": "2026-12-11",
               "value": 605.0
+            },
+            {
+              "date": "2026-12-12",
+              "value": 585.0
+            },
+            {
+              "date": "2026-12-13",
+              "value": 566.0
+            },
+            {
+              "date": "2026-12-14",
+              "value": 566.0
             }
           ]
         },
@@ -22600,17 +22627,17 @@
         {
           "indicator": "秦皇岛港库存",
           "source_indicator": "秦皇岛港库存",
-          "value": 605.0,
-          "value_text": "605.0",
-          "change": -15.0,
+          "value": 566.0,
+          "value_text": "566.0",
+          "change": 0.0,
           "change_pct": null,
           "unit": "万吨",
-          "date": "2026-12-11",
+          "date": "2026-12-14",
           "source": "CCTD",
           "status": "ok",
           "note": "",
-          "age_days": 3,
-          "direction": "down"
+          "age_days": 0,
+          "direction": "flat"
         },
         {
           "indicator": "CCTD秦皇岛现货价",
@@ -22651,8 +22678,8 @@
       "ok": true,
       "latest_count": 12,
       "fetch_date": "2026-12-14",
-      "run_at": "2026-12-14 08:00:05",
-      "checked_at": "2026-12-14 08:00:11",
+      "run_at": "2026-12-14 10:25:34",
+      "checked_at": "2026-12-14 10:25:40",
       "alerts": [],
       "warnings": [
         "指标近期在、今日缺失：广州港(Q5500)[Mysteel]（疑上游改版/降级）",
@@ -22665,18 +22692,18 @@
     "source_files": {
       "today": {
         "path": "/Users/hydtzyj/coal-watch/data/today.json",
-        "mtime": "2026-12-14T08:00:08",
-        "bytes": 4574
+        "mtime": "2026-12-14T10:25:37",
+        "bytes": 4572
       },
       "validation": {
         "path": "/Users/hydtzyj/coal-watch/data/validation.json",
-        "mtime": "2026-12-14T08:00:11",
+        "mtime": "2026-12-14T10:25:40",
         "bytes": 633
       },
       "history": {
         "path": "/Users/hydtzyj/coal-watch/data/history.csv",
-        "mtime": "2026-12-14T08:00:08",
-        "bytes": 536606
+        "mtime": "2026-12-14T10:25:37",
+        "bytes": 536990
       }
     }
   },
