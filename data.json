@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T08:00:14",
+    "generated_at": "2026-12-17T08:01:19",
     "machine": "Air",
     "status": "ok",
     "title": "能源价格看板",
@@ -48364,13 +48364,13 @@
         "input_label": "JKM",
         "input_value": 23.8,
         "input_unit": "美元/MMBtu",
-        "usd_cny": 6.701737,
+        "usd_cny": 6.707307,
         "factor": 27.1,
-        "value": 5.885658324723247,
+        "value": 5.89055005904059,
         "unit": "元/立方米",
         "date": "2026-12-11",
         "source": "JOGMEC/Platts(周)",
-        "fx_date": "Tue, 15 Dec 2026",
+        "fx_date": "Wed, 16 Dec 2026",
         "note": "美元/MMBtu × USD/CNY ÷ 27.1"
       },
       "lng_ton_to_m3": {
