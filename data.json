@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T08:10:05",
+    "generated_at": "2026-12-18T12:10:06",
     "machine": "Air",
     "status": "ok",
     "title": "能源价格看板",
@@ -53,16 +53,16 @@
       },
       "qhd_inventory": {
         "indicator": "秦皇岛港库存",
-        "value": 555.0,
-        "value_text": "555",
-        "change": -2.0,
+        "value": 550.0,
+        "value_text": "550",
+        "change": -5.0,
         "change_pct": null,
         "unit": "万吨",
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "source": "CCTD",
         "status": "ok",
         "note": "",
-        "age_days": 1,
+        "age_days": 0,
         "direction": "down"
       }
     },
@@ -152,31 +152,17 @@
         "direction": "down"
       },
       {
-        "indicator": "广州港(Q5500)",
-        "value": 1080.0,
-        "value_text": "1080",
-        "change": 5.0,
-        "change_pct": null,
-        "unit": "元/吨",
-        "date": "2026-12-14",
-        "source": "Mysteel",
-        "status": "ok",
-        "note": "",
-        "age_days": 4,
-        "direction": "up"
-      },
-      {
         "indicator": "秦皇岛港库存",
-        "value": 555.0,
-        "value_text": "555",
-        "change": -2.0,
+        "value": 550.0,
+        "value_text": "550",
+        "change": -5.0,
         "change_pct": null,
         "unit": "万吨",
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "source": "CCTD",
         "status": "ok",
         "note": "",
-        "age_days": 1,
+        "age_days": 0,
         "direction": "down"
       },
       {
@@ -206,34 +192,6 @@
         "note": "",
         "age_days": 1,
         "direction": "down"
-      },
-      {
-        "indicator": "内蒙古沫煤(Q5500坑口)",
-        "value": 1043.0,
-        "value_text": "1043",
-        "change": null,
-        "change_pct": null,
-        "unit": "元/吨",
-        "date": "2026-12-17",
-        "source": "Mysteel",
-        "status": "ok",
-        "note": "",
-        "age_days": 1,
-        "direction": "flat"
-      },
-      {
-        "indicator": "山西沫煤(Q5500坑口)",
-        "value": 1043.0,
-        "value_text": "1043",
-        "change": null,
-        "change_pct": null,
-        "unit": "元/吨",
-        "date": "2026-12-17",
-        "source": "Mysteel",
-        "status": "ok",
-        "note": "",
-        "age_days": 1,
-        "direction": "flat"
       },
       {
         "indicator": "度电毛利",
@@ -6519,6 +6477,11 @@
             "date": "2026-12-17",
             "value": 555.0,
             "change": -2.0
+          },
+          {
+            "date": "2026-12-18",
+            "value": 550.0,
+            "change": -5.0
           }
         ]
       }
@@ -13803,9 +13766,9 @@
           "unit": "万吨",
           "axis": "inventory",
           "selected": true,
-          "point_count": 204,
+          "point_count": 205,
           "date_start": "2026-05-28",
-          "date_end": "2026-12-17",
+          "date_end": "2026-12-18",
           "points": [
             {
               "date": "2026-05-28",
@@ -14622,6 +14585,10 @@
             {
               "date": "2026-12-17",
               "value": 555.0
+            },
+            {
+              "date": "2026-12-18",
+              "value": 550.0
             }
           ]
         },
@@ -22813,16 +22780,16 @@
         {
           "indicator": "秦皇岛港库存",
           "source_indicator": "秦皇岛港库存",
-          "value": 555.0,
-          "value_text": "555.0",
-          "change": -2.0,
+          "value": 550.0,
+          "value_text": "550.0",
+          "change": -5.0,
           "change_pct": null,
           "unit": "万吨",
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "source": "CCTD",
           "status": "ok",
           "note": "",
-          "age_days": 1,
+          "age_days": 0,
           "direction": "down"
         },
         {
@@ -22862,12 +22829,13 @@
     "status": {
       "state": "ok",
       "ok": true,
-      "latest_count": 13,
+      "latest_count": 10,
       "fetch_date": "2026-12-18",
-      "run_at": "2026-12-18 08:00:05",
-      "checked_at": "2026-12-18 08:00:27",
+      "run_at": "2026-12-18 10:31:38",
+      "checked_at": "2026-12-18 10:32:28",
       "alerts": [],
       "warnings": [
+        "指标近期在、今日缺失：内蒙古沫煤(Q5500坑口)[Mysteel]、山西沫煤(Q5500坑口)[Mysteel]、广州港(Q5500)[Mysteel]（疑上游改版/降级）",
         "跨口径价差：5500K坑口价 827[鄂尔多斯OSPI 2026-12-11] vs 秦皇岛港5500K 760[环渤海BSPI 2026-12-16]，差 +67 元/吨 —— 不同地区/口径/频度，非同一价格链，请人工判断，勿当解析错误",
         "长江口5500K 源站停更/滞后于 2025-11-28（距今 385 天），不可按当日行情解读",
         "北方港5500K 源站停更/滞后于 2025-11-28（距今 385 天），不可按当日行情解读"
@@ -22877,18 +22845,18 @@
     "source_files": {
       "today": {
         "path": "/Users/hydtzyj/coal-watch/data/today.json",
-        "mtime": "2026-12-18T08:00:15",
-        "bytes": 4801
+        "mtime": "2026-12-18T10:32:11",
+        "bytes": 4091
       },
       "validation": {
         "path": "/Users/hydtzyj/coal-watch/data/validation.json",
-        "mtime": "2026-12-18T08:00:27",
-        "bytes": 539
+        "mtime": "2026-12-18T10:32:28",
+        "bytes": 710
       },
       "history": {
         "path": "/Users/hydtzyj/coal-watch/data/history.csv",
-        "mtime": "2026-12-18T08:00:15",
-        "bytes": 540802
+        "mtime": "2026-12-18T10:32:11",
+        "bytes": 540876
       }
     }
   },
