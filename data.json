@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T08:10:05",
+    "generated_at": "2026-12-19T12:10:00",
     "machine": "Air",
     "status": "ok",
     "title": "能源价格看板",
@@ -206,34 +206,6 @@
         "note": "",
         "age_days": 1,
         "direction": "down"
-      },
-      {
-        "indicator": "内蒙古沫煤(Q5500坑口)",
-        "value": 1053.0,
-        "value_text": "1053",
-        "change": null,
-        "change_pct": null,
-        "unit": "元/吨",
-        "date": "2026-12-18",
-        "source": "Mysteel",
-        "status": "ok",
-        "note": "",
-        "age_days": 1,
-        "direction": "flat"
-      },
-      {
-        "indicator": "山西沫煤(Q5500坑口)",
-        "value": 1053.0,
-        "value_text": "1053",
-        "change": null,
-        "change_pct": null,
-        "unit": "元/吨",
-        "date": "2026-12-18",
-        "source": "Mysteel",
-        "status": "ok",
-        "note": "",
-        "age_days": 1,
-        "direction": "flat"
       },
       {
         "indicator": "度电毛利",
@@ -22909,12 +22881,13 @@
     "status": {
       "state": "ok",
       "ok": true,
-      "latest_count": 13,
+      "latest_count": 11,
       "fetch_date": "2026-12-19",
-      "run_at": "2026-12-19 08:00:05",
-      "checked_at": "2026-12-19 08:00:27",
+      "run_at": "2026-12-19 10:35:20",
+      "checked_at": "2026-12-19 10:36:07",
       "alerts": [],
       "warnings": [
+        "指标近期在、今日缺失：内蒙古沫煤(Q5500坑口)[Mysteel]、山西沫煤(Q5500坑口)[Mysteel]（疑上游改版/降级）",
         "跨口径价差：5500K坑口价 846[鄂尔多斯OSPI 2026-12-18] vs 秦皇岛港5500K 760[环渤海BSPI 2026-12-16]，差 +86 元/吨 —— 不同地区/口径/频度，非同一价格链，请人工判断，勿当解析错误",
         "长江口5500K 源站停更/滞后于 2025-11-28（距今 386 天），不可按当日行情解读",
         "北方港5500K 源站停更/滞后于 2025-11-28（距今 386 天），不可按当日行情解读"
@@ -22924,18 +22897,18 @@
     "source_files": {
       "today": {
         "path": "/Users/hydtzyj/coal-watch/data/today.json",
-        "mtime": "2026-12-19T08:00:14",
-        "bytes": 4797
+        "mtime": "2026-12-19T10:35:56",
+        "bytes": 4316
       },
       "validation": {
         "path": "/Users/hydtzyj/coal-watch/data/validation.json",
-        "mtime": "2026-12-19T08:00:27",
-        "bytes": 539
+        "mtime": "2026-12-19T10:36:07",
+        "bytes": 682
       },
       "history": {
         "path": "/Users/hydtzyj/coal-watch/data/history.csv",
-        "mtime": "2026-12-19T08:00:14",
-        "bytes": 542027
+        "mtime": "2026-12-19T10:35:56",
+        "bytes": 542283
       }
     }
   },
