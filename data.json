@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T12:10:00",
+    "generated_at": "2026-12-20T08:01:01",
     "machine": "Air",
     "status": "ok",
     "title": "能源价格看板",
@@ -16,7 +16,7 @@
         "change": 1.0,
         "change_pct": 0.16,
         "unit": "元/吨",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "CCTD",
         "status": "ok",
         "note": "",
@@ -30,7 +30,7 @@
         "change": 5.0,
         "change_pct": 0.66,
         "unit": "元/吨",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "CCTD",
         "status": "ok",
         "note": "",
@@ -44,7 +44,7 @@
         "change": 19.0,
         "change_pct": 2.3,
         "unit": "元/吨",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "CCTD",
         "status": "ok",
         "note": "",
@@ -62,7 +62,7 @@
         "source": "CCTD",
         "status": "ok",
         "note": "",
-        "age_days": 1,
+        "age_days": 2,
         "direction": "down"
       }
     },
@@ -74,7 +74,7 @@
         "change": 1.0,
         "change_pct": 0.16,
         "unit": "元/吨",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "CCTD",
         "status": "ok",
         "note": "",
@@ -88,7 +88,7 @@
         "change": 5.0,
         "change_pct": 0.66,
         "unit": "元/吨",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "CCTD",
         "status": "ok",
         "note": "",
@@ -102,7 +102,7 @@
         "change": 2.0,
         "change_pct": 0.26,
         "unit": "元/吨",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "CCTD",
         "status": "ok",
         "note": "",
@@ -116,7 +116,7 @@
         "change": 19.0,
         "change_pct": 2.3,
         "unit": "元/吨",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "CCTD",
         "status": "ok",
         "note": "",
@@ -130,7 +130,7 @@
         "change": -3.0,
         "change_pct": -0.36,
         "unit": "元/吨",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "CCTD",
         "status": "ok",
         "note": "",
@@ -144,7 +144,7 @@
         "change": -5.0,
         "change_pct": -0.58,
         "unit": "元/吨",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "CCTD",
         "status": "ok",
         "note": "",
@@ -162,7 +162,7 @@
         "source": "Mysteel",
         "status": "ok",
         "note": "",
-        "age_days": 5,
+        "age_days": 6,
         "direction": "up"
       },
       {
@@ -176,7 +176,7 @@
         "source": "CCTD",
         "status": "ok",
         "note": "",
-        "age_days": 1,
+        "age_days": 2,
         "direction": "down"
       },
       {
@@ -186,7 +186,7 @@
         "change": 16.0,
         "change_pct": 1.82,
         "unit": "元/吨",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "CCTD",
         "status": "ok",
         "note": "",
@@ -204,17 +204,45 @@
         "source": "CCTD",
         "status": "ok",
         "note": "",
-        "age_days": 1,
+        "age_days": 2,
         "direction": "down"
       },
       {
+        "indicator": "内蒙古沫煤(Q5500坑口)",
+        "value": 1063.0,
+        "value_text": "1063",
+        "change": null,
+        "change_pct": null,
+        "unit": "元/吨",
+        "date": "2026-12-19",
+        "source": "Mysteel",
+        "status": "ok",
+        "note": "",
+        "age_days": 1,
+        "direction": "flat"
+      },
+      {
+        "indicator": "山西沫煤(Q5500坑口)",
+        "value": 1063.0,
+        "value_text": "1063",
+        "change": null,
+        "change_pct": null,
+        "unit": "元/吨",
+        "date": "2026-12-19",
+        "source": "Mysteel",
+        "status": "ok",
+        "note": "",
+        "age_days": 1,
+        "direction": "flat"
+      },
+      {
         "indicator": "度电毛利",
-        "value": 177.6,
-        "value_text": "177.6",
+        "value": 198.8,
+        "value_text": "198.8",
         "change": null,
         "change_pct": null,
         "unit": "元/MWh",
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "source": "测算",
         "status": "ok",
         "note": "",
@@ -1082,6 +1110,11 @@
             "date": "2026-12-19",
             "value": 612.0,
             "change": 1.0
+          },
+          {
+            "date": "2026-12-20",
+            "value": 612.0,
+            "change": 1.0
           }
         ]
       },
@@ -1942,6 +1975,11 @@
           },
           {
             "date": "2026-12-19",
+            "value": 760.0,
+            "change": 5.0
+          },
+          {
+            "date": "2026-12-20",
             "value": 760.0,
             "change": 5.0
           }
@@ -2806,6 +2844,11 @@
             "date": "2026-12-19",
             "value": 758.0,
             "change": 2.0
+          },
+          {
+            "date": "2026-12-20",
+            "value": 758.0,
+            "change": 2.0
           }
         ]
       },
@@ -3666,6 +3709,11 @@
           },
           {
             "date": "2026-12-19",
+            "value": 846.0,
+            "change": 19.0
+          },
+          {
+            "date": "2026-12-20",
             "value": 846.0,
             "change": 19.0
           }
@@ -4530,6 +4578,11 @@
             "date": "2026-12-19",
             "value": 827.0,
             "change": -3.0
+          },
+          {
+            "date": "2026-12-20",
+            "value": 827.0,
+            "change": -3.0
           }
         ]
       },
@@ -5390,6 +5443,11 @@
           },
           {
             "date": "2026-12-19",
+            "value": 856.0,
+            "change": -5.0
+          },
+          {
+            "date": "2026-12-20",
             "value": 856.0,
             "change": -5.0
           }
@@ -22826,7 +22884,7 @@
           "source": "CCTD",
           "status": "ok",
           "note": "",
-          "age_days": 1,
+          "age_days": 2,
           "direction": "up"
         },
         {
@@ -22841,7 +22899,7 @@
           "source": "CCTD",
           "status": "ok",
           "note": "",
-          "age_days": 1,
+          "age_days": 2,
           "direction": "down"
         },
         {
@@ -22856,7 +22914,7 @@
           "source": "CCTD",
           "status": "ok",
           "note": "",
-          "age_days": 1,
+          "age_days": 2,
           "direction": "up"
         },
         {
@@ -22871,7 +22929,7 @@
           "source": "CCTD",
           "status": "ok",
           "note": "",
-          "age_days": 3,
+          "age_days": 4,
           "direction": "up"
         }
       ],
@@ -22881,34 +22939,33 @@
     "status": {
       "state": "ok",
       "ok": true,
-      "latest_count": 11,
-      "fetch_date": "2026-12-19",
-      "run_at": "2026-12-19 10:35:20",
-      "checked_at": "2026-12-19 10:36:07",
+      "latest_count": 13,
+      "fetch_date": "2026-12-20",
+      "run_at": "2026-12-20 08:00:04",
+      "checked_at": "2026-12-20 08:00:59",
       "alerts": [],
       "warnings": [
-        "指标近期在、今日缺失：内蒙古沫煤(Q5500坑口)[Mysteel]、山西沫煤(Q5500坑口)[Mysteel]（疑上游改版/降级）",
         "跨口径价差：5500K坑口价 846[鄂尔多斯OSPI 2026-12-18] vs 秦皇岛港5500K 760[环渤海BSPI 2026-12-16]，差 +86 元/吨 —— 不同地区/口径/频度，非同一价格链，请人工判断，勿当解析错误",
-        "长江口5500K 源站停更/滞后于 2025-11-28（距今 386 天），不可按当日行情解读",
-        "北方港5500K 源站停更/滞后于 2025-11-28（距今 386 天），不可按当日行情解读"
+        "长江口5500K 源站停更/滞后于 2025-11-28（距今 387 天），不可按当日行情解读",
+        "北方港5500K 源站停更/滞后于 2025-11-28（距今 387 天），不可按当日行情解读"
       ],
       "stale_indicators": []
     },
     "source_files": {
       "today": {
         "path": "/Users/hydtzyj/coal-watch/data/today.json",
-        "mtime": "2026-12-19T10:35:56",
-        "bytes": 4316
+        "mtime": "2026-12-20T08:00:35",
+        "bytes": 4797
       },
       "validation": {
         "path": "/Users/hydtzyj/coal-watch/data/validation.json",
-        "mtime": "2026-12-19T10:36:07",
-        "bytes": 682
+        "mtime": "2026-12-20T08:00:59",
+        "bytes": 539
       },
       "history": {
         "path": "/Users/hydtzyj/coal-watch/data/history.csv",
-        "mtime": "2026-12-19T10:35:56",
-        "bytes": 542283
+        "mtime": "2026-12-20T08:00:35",
+        "bytes": 542853
       }
     }
   },
@@ -22926,7 +22983,7 @@
         "source": "上海交易中心",
         "status": "ok",
         "note": "",
-        "age_days": 2,
+        "age_days": 3,
         "direction": "up"
       },
       "national_lng": {
@@ -22940,7 +22997,7 @@
         "source": "上海交易中心",
         "status": "ok",
         "note": "",
-        "age_days": 2,
+        "age_days": 3,
         "direction": "up"
       },
       "jkm": {
@@ -22954,7 +23011,7 @@
         "source": "EnergyRiskIQ",
         "status": "miss",
         "note": "EnergyRiskIQ 接口失败",
-        "age_days": 1,
+        "age_days": 2,
         "direction": "flat"
       },
       "henry_hub": {
@@ -22968,7 +23025,7 @@
         "source": "EIA",
         "status": "ok",
         "note": "",
-        "age_days": 4,
+        "age_days": 5,
         "direction": "up"
       },
       "ttf": {
@@ -22982,7 +23039,7 @@
         "source": "手动",
         "status": "manual",
         "note": "JOGMEC 未解析到该指标",
-        "age_days": 1,
+        "age_days": 2,
         "direction": "flat"
       }
     },
@@ -22998,7 +23055,7 @@
         "source": "上海交易中心",
         "status": "ok",
         "note": "",
-        "age_days": 2,
+        "age_days": 3,
         "direction": "up"
       },
       {
@@ -23012,7 +23069,7 @@
         "source": "上海交易中心",
         "status": "ok",
         "note": "",
-        "age_days": 2,
+        "age_days": 3,
         "direction": "up"
       },
       {
@@ -23026,7 +23083,7 @@
         "source": "上海交易中心",
         "status": "ok",
         "note": "",
-        "age_days": 2,
+        "age_days": 3,
         "direction": "flat"
       },
       {
@@ -23040,7 +23097,7 @@
         "source": "上海交易中心",
         "status": "ok",
         "note": "",
-        "age_days": 2,
+        "age_days": 3,
         "direction": "up"
       },
       {
@@ -23054,7 +23111,7 @@
         "source": "EnergyRiskIQ",
         "status": "miss",
         "note": "EnergyRiskIQ 接口失败",
-        "age_days": 1,
+        "age_days": 2,
         "direction": "flat"
       },
       {
@@ -23068,7 +23125,7 @@
         "source": "EIA",
         "status": "ok",
         "note": "",
-        "age_days": 4,
+        "age_days": 5,
         "direction": "up"
       },
       {
@@ -23082,7 +23139,7 @@
         "source": "手动",
         "status": "manual",
         "note": "JOGMEC 未解析到该指标",
-        "age_days": 1,
+        "age_days": 2,
         "direction": "flat"
       },
       {
@@ -23096,7 +23153,7 @@
         "source": "上海交易中心",
         "status": "miss",
         "note": "近10天该地区无有效报价",
-        "age_days": 1,
+        "age_days": 2,
         "direction": "flat"
       }
     ],
@@ -49546,7 +49603,7 @@
           "source": "上海交易中心",
           "status": "ok",
           "note": "",
-          "age_days": 2,
+          "age_days": 3,
           "direction": "up"
         },
         {
@@ -49561,7 +49618,7 @@
           "source": "上海交易中心",
           "status": "ok",
           "note": "",
-          "age_days": 2,
+          "age_days": 3,
           "direction": "up"
         },
         {
@@ -49576,7 +49633,7 @@
           "source": "上海交易中心",
           "status": "ok",
           "note": "",
-          "age_days": 2,
+          "age_days": 3,
           "direction": "flat"
         },
         {
@@ -49591,7 +49648,7 @@
           "source": "上海交易中心",
           "status": "ok",
           "note": "",
-          "age_days": 2,
+          "age_days": 3,
           "direction": "up"
         },
         {
@@ -49606,7 +49663,7 @@
           "source": "上海交易中心",
           "status": "ok",
           "note": "",
-          "age_days": 70,
+          "age_days": 71,
           "direction": "flat"
         },
         {
@@ -49621,7 +49678,7 @@
           "source": "JOGMEC/Platts(周)",
           "status": "ok",
           "note": "",
-          "age_days": 8,
+          "age_days": 9,
           "direction": "down"
         },
         {
@@ -49636,7 +49693,7 @@
           "source": "EIA",
           "status": "ok",
           "note": "",
-          "age_days": 4,
+          "age_days": 5,
           "direction": "up"
         },
         {
@@ -49651,7 +49708,7 @@
           "source": "JOGMEC/Platts(周)",
           "status": "ok",
           "note": "",
-          "age_days": 8,
+          "age_days": 9,
           "direction": "down"
         }
       ],
