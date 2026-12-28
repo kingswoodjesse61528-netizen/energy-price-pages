@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T08:10:04",
+    "generated_at": "2026-12-28T12:10:05",
     "machine": "Air",
     "status": "ok",
     "title": "能源价格看板",
@@ -53,17 +53,17 @@
       },
       "qhd_inventory": {
         "indicator": "秦皇岛港库存",
-        "value": 505.0,
-        "value_text": "505",
-        "change": 5.0,
+        "value": 485.0,
+        "value_text": "485",
+        "change": -12.0,
         "change_pct": null,
         "unit": "万吨",
-        "date": "2026-12-25",
+        "date": "2026-12-28",
         "source": "CCTD",
         "status": "ok",
         "note": "",
-        "age_days": 3,
-        "direction": "up"
+        "age_days": 0,
+        "direction": "down"
       }
     },
     "latest": [
@@ -167,17 +167,17 @@
       },
       {
         "indicator": "秦皇岛港库存",
-        "value": 505.0,
-        "value_text": "505",
-        "change": 5.0,
+        "value": 485.0,
+        "value_text": "485",
+        "change": -12.0,
         "change_pct": null,
         "unit": "万吨",
-        "date": "2026-12-25",
+        "date": "2026-12-28",
         "source": "CCTD",
         "status": "ok",
         "note": "",
-        "age_days": 3,
-        "direction": "up"
+        "age_days": 0,
+        "direction": "down"
       },
       {
         "indicator": "5500K车板价",
@@ -6869,6 +6869,21 @@
             "date": "2026-12-25",
             "value": 505.0,
             "change": 5.0
+          },
+          {
+            "date": "2026-12-26",
+            "value": 500.0,
+            "change": -5.0
+          },
+          {
+            "date": "2026-12-27",
+            "value": 497.0,
+            "change": -3.0
+          },
+          {
+            "date": "2026-12-28",
+            "value": 485.0,
+            "change": -12.0
           }
         ]
       }
@@ -14177,9 +14192,9 @@
           "unit": "万吨",
           "axis": "inventory",
           "selected": true,
-          "point_count": 212,
+          "point_count": 215,
           "date_start": "2026-05-28",
-          "date_end": "2026-12-25",
+          "date_end": "2026-12-28",
           "points": [
             {
               "date": "2026-05-28",
@@ -15028,6 +15043,18 @@
             {
               "date": "2026-12-25",
               "value": 505.0
+            },
+            {
+              "date": "2026-12-26",
+              "value": 500.0
+            },
+            {
+              "date": "2026-12-27",
+              "value": 497.0
+            },
+            {
+              "date": "2026-12-28",
+              "value": 485.0
             }
           ]
         },
@@ -23231,17 +23258,17 @@
         {
           "indicator": "秦皇岛港库存",
           "source_indicator": "秦皇岛港库存",
-          "value": 505.0,
-          "value_text": "505.0",
-          "change": 5.0,
+          "value": 485.0,
+          "value_text": "485.0",
+          "change": -12.0,
           "change_pct": null,
           "unit": "万吨",
-          "date": "2026-12-25",
+          "date": "2026-12-28",
           "source": "CCTD",
           "status": "ok",
           "note": "",
-          "age_days": 3,
-          "direction": "up"
+          "age_days": 0,
+          "direction": "down"
         },
         {
           "indicator": "CCTD秦皇岛现货价",
@@ -23282,8 +23309,8 @@
       "ok": true,
       "latest_count": 13,
       "fetch_date": "2026-12-28",
-      "run_at": "2026-12-28 08:00:00",
-      "checked_at": "2026-12-28 08:00:06",
+      "run_at": "2026-12-28 10:44:42",
+      "checked_at": "2026-12-28 10:44:49",
       "alerts": [],
       "warnings": [
         "跨口径价差：5500K坑口价 888[鄂尔多斯OSPI 2026-12-25] vs 秦皇岛港5500K 760[环渤海BSPI 2026-12-23]，差 +128 元/吨 —— 不同地区/口径/频度，非同一价格链，请人工判断，勿当解析错误",
@@ -23295,18 +23322,18 @@
     "source_files": {
       "today": {
         "path": "/Users/hydtzyj/coal-watch/data/today.json",
-        "mtime": "2026-12-28T08:00:03",
-        "bytes": 4792
+        "mtime": "2026-12-28T10:44:45",
+        "bytes": 4794
       },
       "validation": {
         "path": "/Users/hydtzyj/coal-watch/data/validation.json",
-        "mtime": "2026-12-28T08:00:06",
+        "mtime": "2026-12-28T10:44:49",
         "bytes": 540
       },
       "history": {
         "path": "/Users/hydtzyj/coal-watch/data/history.csv",
-        "mtime": "2026-12-28T08:00:03",
-        "bytes": 550651
+        "mtime": "2026-12-28T10:44:46",
+        "bytes": 550868
       }
     }
   },
