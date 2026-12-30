@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T08:10:05",
+    "generated_at": "2026-12-30T12:10:04",
     "machine": "Air",
     "status": "ok",
     "title": "能源价格看板",
@@ -53,16 +53,16 @@
       },
       "qhd_inventory": {
         "indicator": "秦皇岛港库存",
-        "value": 482.0,
-        "value_text": "482",
-        "change": -3.0,
+        "value": 478.0,
+        "value_text": "478",
+        "change": -4.0,
         "change_pct": null,
         "unit": "万吨",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "source": "CCTD",
         "status": "ok",
         "note": "",
-        "age_days": 1,
+        "age_days": 0,
         "direction": "down"
       }
     },
@@ -167,16 +167,16 @@
       },
       {
         "indicator": "秦皇岛港库存",
-        "value": 482.0,
-        "value_text": "482",
-        "change": -3.0,
+        "value": 478.0,
+        "value_text": "478",
+        "change": -4.0,
         "change_pct": null,
         "unit": "万吨",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "source": "CCTD",
         "status": "ok",
         "note": "",
-        "age_days": 1,
+        "age_days": 0,
         "direction": "down"
       },
       {
@@ -6949,6 +6949,11 @@
             "date": "2026-12-29",
             "value": 482.0,
             "change": -3.0
+          },
+          {
+            "date": "2026-12-30",
+            "value": 478.0,
+            "change": -4.0
           }
         ]
       }
@@ -14265,9 +14270,9 @@
           "unit": "万吨",
           "axis": "inventory",
           "selected": true,
-          "point_count": 216,
+          "point_count": 217,
           "date_start": "2026-05-28",
-          "date_end": "2026-12-29",
+          "date_end": "2026-12-30",
           "points": [
             {
               "date": "2026-05-28",
@@ -15132,6 +15137,10 @@
             {
               "date": "2026-12-29",
               "value": 482.0
+            },
+            {
+              "date": "2026-12-30",
+              "value": 478.0
             }
           ]
         },
@@ -23335,16 +23344,16 @@
         {
           "indicator": "秦皇岛港库存",
           "source_indicator": "秦皇岛港库存",
-          "value": 482.0,
-          "value_text": "482.0",
-          "change": -3.0,
+          "value": 478.0,
+          "value_text": "478.0",
+          "change": -4.0,
           "change_pct": null,
           "unit": "万吨",
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "source": "CCTD",
           "status": "ok",
           "note": "",
-          "age_days": 1,
+          "age_days": 0,
           "direction": "down"
         },
         {
@@ -23386,8 +23395,8 @@
       "ok": true,
       "latest_count": 13,
       "fetch_date": "2026-12-30",
-      "run_at": "2026-12-30 08:00:04",
-      "checked_at": "2026-12-30 08:00:11",
+      "run_at": "2026-12-30 10:46:27",
+      "checked_at": "2026-12-30 10:46:34",
       "alerts": [],
       "warnings": [
         "跨口径价差：5500K坑口价 888[鄂尔多斯OSPI 2026-12-25] vs 秦皇岛港5500K 760[环渤海BSPI 2026-12-23]，差 +128 元/吨 —— 不同地区/口径/频度，非同一价格链，请人工判断，勿当解析错误",
@@ -23399,18 +23408,18 @@
     "source_files": {
       "today": {
         "path": "/Users/hydtzyj/coal-watch/data/today.json",
-        "mtime": "2026-12-30T08:00:08",
+        "mtime": "2026-12-30T10:46:30",
         "bytes": 4796
       },
       "validation": {
         "path": "/Users/hydtzyj/coal-watch/data/validation.json",
-        "mtime": "2026-12-30T08:00:11",
+        "mtime": "2026-12-30T10:46:34",
         "bytes": 540
       },
       "history": {
         "path": "/Users/hydtzyj/coal-watch/data/history.csv",
-        "mtime": "2026-12-30T08:00:08",
-        "bytes": 552907
+        "mtime": "2026-12-30T10:46:30",
+        "bytes": 552981
       }
     }
   },
