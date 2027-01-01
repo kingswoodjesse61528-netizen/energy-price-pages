@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T08:10:04",
+    "generated_at": "2027-01-01T12:10:05",
     "machine": "Air",
     "status": "ok",
     "title": "能源价格看板",
@@ -23476,8 +23476,8 @@
       "ok": true,
       "latest_count": 13,
       "fetch_date": "2027-01-01",
-      "run_at": "2027-01-01 08:00:05",
-      "checked_at": "2027-01-01 08:00:13",
+      "run_at": "2027-01-01 10:48:02",
+      "checked_at": "2027-01-01 10:48:48",
       "alerts": [],
       "warnings": [
         "跨口径价差：5500K坑口价 888[鄂尔多斯OSPI 2026-12-25] vs 秦皇岛港5500K 765[环渤海BSPI 2026-12-30]，差 +123 元/吨 —— 不同地区/口径/频度，非同一价格链，请人工判断，勿当解析错误",
@@ -23489,17 +23489,17 @@
     "source_files": {
       "today": {
         "path": "/Users/hydtzyj/coal-watch/data/today.json",
-        "mtime": "2027-01-01T08:00:09",
+        "mtime": "2027-01-01T10:48:38",
         "bytes": 4799
       },
       "validation": {
         "path": "/Users/hydtzyj/coal-watch/data/validation.json",
-        "mtime": "2027-01-01T08:00:13",
+        "mtime": "2027-01-01T10:48:48",
         "bytes": 540
       },
       "history": {
         "path": "/Users/hydtzyj/coal-watch/data/history.csv",
-        "mtime": "2027-01-01T08:00:09",
+        "mtime": "2027-01-01T10:48:38",
         "bytes": 554604
       }
     }
